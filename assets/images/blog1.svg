@@ -1,0 +1,24 @@
+<!-- blog1.svg -->
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#f8f9fa" rx="10"/>
+  <rect x="50" y="40" width="300" height="20" rx="5" fill="#0d6efd" opacity="0.2"/>
+  <rect x="50" y="80" width="250" height="20" rx="5" fill="#0d6efd" opacity="0.2"/>
+  <rect x="50" y="120" width="200" height="20" rx="5" fill="#0d6efd" opacity="0.2"/>
+  <circle cx="200" cy="160" r="20" fill="#0d6efd" opacity="0.1"/>
+</svg>
+
+<!-- blog2.svg -->
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#f8f9fa" rx="10"/>
+  <circle cx="200" cy="80" r="40" fill="#0d6efd" opacity="0.1"/>
+  <rect x="100" y="130" width="200" height="15" rx="5" fill="#0d6efd" opacity="0.2"/>
+  <rect x="120" y="155" width="160" height="15" rx="5" fill="#0d6efd" opacity="0.2"/>
+</svg>
+
+<!-- blog3.svg -->
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#f8f9fa" rx="10"/>
+  <rect x="80" y="40" width="240" height="100" rx="10" fill="#0d6efd" opacity="0.1"/>
+  <line x1="120" y1="70" x2="280" y2="70" stroke="#0d6efd" stroke-width="4" opacity="0.2"/>
+  <line x1="120" y1="100" x2="240" y2="100" stroke="#0d6efd" stroke-width="4" opacity="0.2"/>
+</svg>

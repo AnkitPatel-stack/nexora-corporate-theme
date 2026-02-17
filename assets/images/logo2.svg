@@ -1,0 +1,6 @@
+<!-- logo2.svg -->
+<svg width="120" height="60" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="60" fill="white" rx="8"/>
+  <circle cx="60" cy="30" r="15" fill="#0d6efd" opacity="0.1"/>
+  <text x="45" y="35" font-family="Inter, Arial" font-size="14" fill="#0d6efd">LOGO</text>
+</svg>

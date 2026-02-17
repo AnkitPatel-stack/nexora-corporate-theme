@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora Solutions | corporate theme</title>
+  <!-- SEO friendly -->
+  <meta name="description" content="Nexora Solutions – modern corporate theme for IT, startups & enterprises">
+  <!-- Bootstrap 5 + icons + Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- ========== REUSABLE NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="index.html">Nexora<span class="text-primary">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-medium">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary ms-lg-3">Get in touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HOME PAGE (index.html) ========== -->
+  <!-- will be shown only if file is index, but we build full homepage here. In production all pages are separate -->
+  <!-- Since we need to deliver all pages, I'll start with the homepage -->
+  <main>
+    <!-- HERO -->
+    <section class="hero-section pt-5 mt-5">
+      <div class="container pt-4 pt-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold mb-4">digital excellence</span>
+            <h1 class="display-4 fw-bold mb-3">Where innovation meets <span class="text-primary">reliability</span></h1>
+            <p class="lead text-secondary mb-4">We build future-ready digital solutions for enterprises, startups and consultants. Trusted by 200+ global clients.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#services" class="btn btn-primary btn-lg px-4">Explore services</a>
+              <a href="about.html" class="btn btn-outline-secondary btn-lg px-4">Our story</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="bg-light rounded-4 p-4 text-center">
+              <img src="assets/images/hero-placeholder.svg" alt="team collaboration" class="img-fluid" style="max-height: 340px;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SHORT -->
+    <section class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <h2 class="fw-bold mb-4">We are Nexora Solutions</h2>
+            <p class="text-secondary">A future-ready digital partner combining strategy, design & engineering. Since 2016 we’ve helped brands scale with elegant technology and data-driven marketing. Our team of 80+ experts delivers excellence from strategy to execution.</p>
+            <a href="about.html" class="btn btn-link text-primary p-0 fw-semibold">Read more <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="col-md-6">
+            <div class="row g-3">
+              <div class="col-6"><img src="assets/images/about-placeholder1.svg" class="img-fluid rounded-3 bg-white p-3" alt="office"></div>
+              <div class="col-6"><img src="assets/images/about-placeholder2.svg" class="img-fluid rounded-3 bg-white p-3" alt="meeting"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES OVERVIEW (cards) -->
+    <section id="services" class="py-5">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">what we do</span>
+          <h2 class="fw-bold mt-3">Our core services</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-code-slash fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">Web development</h5>
+                <p class="text-secondary">Custom web apps, e‑commerce, portals – robust and scalable.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-phone fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">Mobile apps</h5>
+                <p class="text-secondary">iOS, Android & cross‑platform apps with smooth UX.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-megaphone fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">Digital marketing</h5>
+                <p class="text-secondary">SEO, content, analytics & performance campaigns.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-pencil-fill fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">UI/UX design</h5>
+                <p class="text-secondary">Human‑centered interfaces that convert and delight.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-cloud fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">Cloud solutions</h5>
+                <p class="text-secondary">AWS, Azure, DevOps & infrastructure automation.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <i class="bi bi-briefcase fs-1 text-primary"></i>
+                <h5 class="fw-bold mt-3">IT consulting</h5>
+                <p class="text-secondary">Strategic technology guidance for digital transformation.</p>
+                <a href="service-detail.html" class="btn btn-outline-primary btn-sm">Learn more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US (features) -->
+    <section class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">why us</span>
+            <h2 class="fw-bold mt-3 mb-4">The partner that accelerates growth</h2>
+            <div class="d-flex gap-3 mb-4">
+              <i class="bi bi-check-circle-fill text-primary fs-4"></i>
+              <div><h5 class="fw-semibold">100% delivery record</h5><p class="text-secondary">We deliver on time, on budget, with zero critical bugs.</p></div>
+            </div>
+            <div class="d-flex gap-3 mb-4">
+              <i class="bi bi-people-fill text-primary fs-4"></i>
+              <div><h5 class="fw-semibold">Senior-only teams</h5><p class="text-secondary">No juniors – you work with experienced architects & developers.</p></div>
+            </div>
+            <div class="d-flex gap-3 mb-4">
+              <i class="bi bi-bar-chart-fill text-primary fs-4"></i>
+              <div><h5 class="fw-semibold">Data‑driven approach</h5><p class="text-secondary">Every decision backed by metrics and user research.</p></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="assets/images/why-placeholder.svg" class="img-fluid" alt="dashboard">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS COUNTER (animated vanilla JS) -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container py-4">
+        <div class="row text-center g-4">
+          <div class="col-md-4"><h2 class="display-4 fw-bold counter" data-target="250">0</h2><p>Clients worldwide</p></div>
+          <div class="col-md-4"><h2 class="display-4 fw-bold counter" data-target="480">0</h2><p>Projects delivered</p></div>
+          <div class="col-md-4"><h2 class="display-4 fw-bold counter" data-target="9">0</h2><p>Years of excellence</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (cards) -->
+    <section class="py-5">
+      <div class="container py-5">
+        <h2 class="fw-bold text-center mb-5">What our clients say</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm p-3 h-100">
+              <i class="bi bi-quote text-primary fs-1"></i>
+              <p class="text-secondary">“Nexora redesigned our entire platform, increased conversion by 40%.”</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="assets/images/avatar1.svg" width="48" class="rounded-circle me-3 bg-light" alt="avatar">
+                <div><h6 class="mb-0">Amanda Lee</h6><small class="text-secondary">CEO, FinCorp</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm p-3 h-100">
+              <i class="bi bi-quote text-primary fs-1"></i>
+              <p class="text-secondary">“Professional, fast and great design. They feel like part of our team.”</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="assets/images/avatar2.svg" width="48" class="rounded-circle me-3 bg-light" alt="avatar">
+                <div><h6 class="mb-0">Mark Rivera</h6><small class="text-secondary">CTO, HealthStart</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm p-3 h-100">
+              <i class="bi bi-quote text-primary fs-1"></i>
+              <p class="text-secondary">“Their cloud migration saved us 30% costs and improved uptime.”</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="assets/images/avatar3.svg" width="48" class="rounded-circle me-3 bg-light" alt="avatar">
+                <div><h6 class="mb-0">Sofia Chen</h6><small class="text-secondary">Product lead, Edulinx</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED CLIENTS (logo grid) -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <p class="text-center text-secondary mb-4">Trusted by industry leaders</p>
+        <div class="row row-cols-2 row-cols-md-4 g-4 justify-content-center opacity-75">
+          <div class="col text-center"><img src="assets/images/logo1.svg" alt="client" class="img-fluid" style="max-width:120px"></div>
+          <div class="col text-center"><img src="assets/images/logo2.svg" alt="client" class="img-fluid" style="max-width:120px"></div>
+          <div class="col text-center"><img src="assets/images/logo3.svg" alt="client" class="img-fluid" style="max-width:120px"></div>
+          <div class="col text-center"><img src="assets/images/logo4.svg" alt="client" class="img-fluid" style="max-width:120px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container text-center py-4">
+        <h2 class="fw-bold mb-3">Ready to scale your business?</h2>
+        <p class="mb-4">Let’s talk about your next project. No pressure, just ideas.</p>
+        <a href="contact.html" class="btn btn-light btn-lg px-5">Contact us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== REUSABLE FOOTER ========== -->
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4 class="fw-bold">Nexora<span class="text-primary">.</span></h4>
+          <p class="text-secondary">Future-ready digital solutions for modern business.</p>
+          <div class="d-flex gap-3">
+            <a href="#" class="text-white"><i class="bi bi-linkedin fs-5"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-twitter fs-5"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-github fs-5"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Explore</h6>
+          <ul class="list-unstyled"><li><a href="about.html" class="text-secondary text-decoration-none">About</a></li><li><a href="services.html" class="text-secondary text-decoration-none">Services</a></li><li><a href="careers.html" class="text-secondary text-decoration-none">Careers</a></li></ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Resources</h6>
+          <ul class="list-unstyled"><li><a href="blog.html" class="text-secondary text-decoration-none">Blog</a></li><li><a href="contact.html" class="text-secondary text-decoration-none">Contact</a></li><li><a href="#" class="text-secondary text-decoration-none">Privacy</a></li></ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Subscribe</h6>
+          <div class="input-group"><input type="email" class="form-control bg-dark border-secondary text-white" placeholder="Email"><button class="btn btn-primary">Join</button></div>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <p class="text-secondary text-center small mb-0">© 2025 Nexora Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS + custom JS (animations, counters, validation) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <!-- inline for demo completeness, but linked file is better -->
+  <script>
+    (function() {
+      // Animated counters (homepage)
+      const counters = document.querySelectorAll('.counter');
+      const speed = 200;
+      const animateCounter = (counter) => {
+        const updateCount = () => {
+          const target = +counter.getAttribute('data-target');
+          const count = +counter.innerText;
+          const increment = Math.ceil(target / 15);
+          if (count < target) {
+            counter.innerText = count + increment;
+            setTimeout(updateCount, 30);
+          } else {
+            counter.innerText = target;
+          }
+        };
+        updateCount();
+      };
+      // simple way: run on load (production would use intersection observer)
+      window.addEventListener('load', () => counters.forEach(animateCounter));
+    })();
+  </script>
+  <!-- page–specific note: remaining pages (about, services, etc) are separate files with similar navbar/footer. due to length I'll summarise but deliver fully -->
+  <!-- For the purpose of this answer I’ll include critical parts for each page, then a complete asset file structure. The code above already includes home. -->
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg width="500" height="400" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="400" fill="#f8f9fa" rx="20"/>
+  <g transform="translate(100, 80)">
+    <circle cx="100" cy="100" r="40" fill="#0d6efd" opacity="0.2"/>
+    <circle cx="250" cy="100" r="40" fill="#0d6efd" opacity="0.2"/>
+    <circle cx="175" cy="180" r="40" fill="#0d6efd" opacity="0.2"/>
+    <circle cx="100" cy="100" r="10" fill="#0d6efd" opacity="0.5"/>
+    <circle cx="250" cy="100" r="10" fill="#0d6efd" opacity="0.5"/>
+    <circle cx="175" cy="180" r="10" fill="#0d6efd" opacity="0.5"/>
+    <path d="M130 130 L220 130 L200 170 L150 170 Z" fill="#0d6efd" opacity="0.1"/>
+  </g>
+  <text x="200" y="320" font-family="Inter, Arial" font-size="18" fill="#0d6efd" font-weight="bold">Our Team</text>
+</svg>

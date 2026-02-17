@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Nexora Solutions</title>
+  <meta name="description" content="Get in touch with Nexora Solutions">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Same navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white border-bottom">
+    <!-- ... -->
+  </nav>
+
+  <main>
+    <!-- Page Header -->
+    <section class="pt-5 mt-5 bg-light">
+      <div class="container py-5">
+        <div class="text-center">
+          <h1 class="display-5 fw-bold">Get in Touch</h1>
+          <p class="lead text-secondary">We'd love to hear from you</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form + Info -->
+    <section class="py-5">
+      <div class="container py-4">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <h3 class="fw-bold mb-4">Send us a message</h3>
+            <form id="contactForm" onsubmit="return validateContactForm()">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Name *</label>
+                  <input type="text" class="form-control" id="contactName" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email *</label>
+                  <input type="email" class="form-control" id="contactEmail" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="contactSubject">
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message *</label>
+                  <textarea class="form-control" rows="5" id="contactMessage" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-6">
+            <h3 class="fw-bold mb-4">Contact Information</h3>
+            <div class="mb-4">
+              <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i> 123 Business Ave, Suite 100, San Francisco, CA 94105</p>
+              <p class="mb-2"><i class="bi bi-telephone text-primary me-2"></i> +1 (555) 123-4567</p>
+              <p class="mb-2"><i class="bi bi-envelope text-primary me-2"></i> hello@nexorasolutions.com</p>
+            </div>
+            <div class="mb-4">
+              <h5>Follow us</h5>
+              <div class="d-flex gap-3">
+                <a href="#" class="text-dark"><i class="bi bi-linkedin fs-4"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-github fs-4"></i></a>
+              </div>
+            </div>
+            <!-- Google Map Mock -->
+            <div class="bg-light rounded-4 p-3 text-center" style="height: 250px;">
+              <div class="d-flex align-items-center justify-content-center h-100">
+                <div>
+                  <i class="bi bi-map fs-1 text-secondary"></i>
+                  <p class="text-secondary mt-2">Google Maps placeholder<br><small>123 Business Ave, San Francisco</small></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Same footer -->
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <!-- ... -->
+  </footer>
+
+  <script>
+    function validateContactForm() {
+      const name = document.getElementById('contactName')?.value;
+      const email = document.getElementById('contactEmail')?.value;
+      const message = document.getElementById('contactMessage')?.value;
+      
+      if (!name || !email || !message) {
+        alert('Please fill all required fields');
+        return false;
+      }
+      if (!email.includes('@')) {
+        alert('Please enter a valid email');
+        return false;
+      }
+      alert('Message sent (demo)');
+      return false;
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

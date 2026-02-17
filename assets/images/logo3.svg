@@ -1,0 +1,6 @@
+<!-- logo3.svg -->
+<svg width="120" height="60" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="60" fill="white" rx="8"/>
+  <polygon points="60,15 80,40 40,40" fill="#0d6efd" opacity="0.2"/>
+  <text x="45" y="45" font-family="Inter, Arial" font-size="12" fill="#0d6efd">BRAND</text>
+</svg>
